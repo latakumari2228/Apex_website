@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client onboarding | Apex Consulting</title>
+<meta name="description" content="Welcome to Apex. Fill in your brand's onboarding brief: nine short chapters, about fifteen minutes.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./onboarding.css">
+</head>
+<body data-view="intro">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="apex" viewBox="0 0 168 70"><path d="M14.3886 52.0988H0.000976562V20.83H31.7791L43.0614 52.0988H28.695L26.8205 46.8113H16.2631L14.3886 52.0988ZM10.477 39.4371H24.2032L21.5436 31.6703L10.4805 39.4371H10.477Z" style="fill:var(--ape,currentColor)"/><path d="M35.0674 20.83H66.0886C70.2443 20.83 73.438 21.8451 75.6662 23.8716C77.8944 25.9018 79.0085 28.4093 79.0085 31.4015C79.0085 34.3936 77.951 36.8092 75.836 38.8606C73.721 40.9084 71.1745 41.934 68.1965 41.934C65.7137 41.934 63.2379 41.0251 60.7693 39.2072L71.4291 52.0952H46.4028L35.0674 20.83ZM50.7071 27.5923L57.0379 34.5598C57.4624 34.6695 61.5898 34.5598 61.9612 34.5598C63.0399 34.5598 63.9135 34.2309 64.5784 33.5766C65.2433 32.9223 65.5793 32.0593 65.5793 30.9947C65.5793 29.9302 65.2963 29.1132 64.7269 28.5048C64.1575 27.8965 63.3511 27.5923 62.3007 27.5923H50.7071Z" style="fill:var(--ape,currentColor)"/><path d="M121.435 37.1415L109.597 52.1022L74.9189 51.9925L82.6291 20.7485L109.597 20.8334L121.435 35.4333L96.9956 28.6815V32.5543H105.763V40.4024H96.9956V44.254L121.435 37.1415Z" style="fill:var(--ape,currentColor)"/><path d="M123.856 36.2822L111.17 20.8335H126.877L131.666 26.5914L136.242 20.8335L167.939 0.691507L139.563 36.1974L166.581 69.0683L136.904 52.0988L131.754 45.8917L126.795 52.0988H111.173L123.86 36.2787L123.856 36.2822Z" style="fill:var(--xm,currentColor)"/></symbol><symbol id="xmk" viewBox="110 0 59 70"><path d="M123.856 36.2822L111.17 20.8335H126.877L131.666 26.5914L136.242 20.8335L167.939 0.691507L139.563 36.1974L166.581 69.0683L136.904 52.0988L131.754 45.8917L126.795 52.0988H111.173L123.86 36.2787L123.856 36.2822Z" fill="currentColor"/></symbol></defs></svg>
+<section class="cover" id="cover"></section>
+<div class="ws">
+<header class="bar">
+<div class="in">
+<a href="#" id="home" aria-label="Apex Consulting, back to cover"><svg class="apx"><use href="#apex"/></svg></a>
+<span class="vol">Onboarding brief · Vol. 07</span>
+<span class="sp"></span>
+<a class="bar-home" href="/">Apex home</a>
+<span class="saved" id="saved"><i></i><span id="savedTxt">autosaves</span></span>
+<button class="fbtn" id="fbtn" type="button">Brand file <span class="num" id="fpct">0%</span></button>
+</div>
+<span class="prog" id="prog"></span>
+</header>
+<div class="strip" id="strip" aria-hidden="true"></div>
+
+<div class="grid">
+<nav class="rail" aria-label="Contents">
+<h4>Contents</h4>
+<div id="toc"></div>
+<div class="meter"><i id="meter"></i></div>
+<div class="mlab"><span>Brief complete</span><span class="num" id="mpct">0%</span></div>
+</nav>
+<main class="stage" id="stage" aria-live="polite"></main>
+<aside class="file" id="file" aria-label="Your brand file">
+<div class="lh"><svg class="apx" style="--ape:#1C5DC9;--xm:#0B0D12"><use href="#apex"/></svg><span>Brand file · Vol. 07<br><span id="fdate"></span></span><button class="fx" id="fx" type="button" aria-label="Close brand file">×</button></div>
+<div id="fbody"></div>
+</aside>
+</div>
+</div>
+
+<canvas id="fxc" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90"></canvas>
+<script type="module" src="./onboarding.js"></script>
+</body>
+</html>
